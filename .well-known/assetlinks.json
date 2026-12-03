@@ -1,1 +1,13 @@
 
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ibnalnafis.lab",
+      "sha256_cert_fingerprints": [
+        "76:8B:E7:9D:AB:88:02:22:59:AF:7F:BC:06:B4:23:A2:66:4F:E4:DF:42:24:24:55:CE:2F:FE:AC:FB:1A:59:39"
+      ]
+    }
+  }
+]
